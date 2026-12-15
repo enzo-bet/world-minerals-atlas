@@ -1,0 +1,19 @@
+{
+  "name": "World Rocks and Minerals Atlas",
+  "short_name": "Rocks and Minerals Atlas",
+  "description": "A free guide to rocks and minerals: 800 minerals, rocks, gemstones, famous diamonds and crown jewels, famous fossils, and meteorites and impact craters.",
+  "id": "/",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0e0d16",
+  "theme_color": "#0e0d16",
+  "categories": ["education", "books", "reference"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
